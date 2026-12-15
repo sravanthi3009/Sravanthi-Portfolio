@@ -47,7 +47,7 @@ document.addEventListener("click", (event) => {
   const control = event.target.closest("[data-open], [data-action]");
   if (!control) return;
   if (control.dataset.open) {
-    window.open(control.dataset.open, "_blank", "noopener,noreferrer");
+    window.location.href = control.dataset.open;
     return;
   }
   if (control.dataset.action === "email") {
